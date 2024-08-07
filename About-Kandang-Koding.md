@@ -1,0 +1,1 @@
+Kandang Koding adalah komunitas keluarga pecinta koding. Kami berkumpul dengan satu alasan karena sama-sama menyukai aktivitas koding-kodingan. Kami akan membagikan pengalaman seputar koding bagi anak-anak supaya mereka memiliki kesukaan koding
